@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111217">
+  <meta name="google-client-id" content="">
+  <title>TEZCODEMARS — Barber CRM</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<div id="offlineBar" class="offline-bar">● <span data-i18n="offline">Offline mode — local changes are preserved where possible</span></div>
+<div id="toastHost"></div>
+<div id="authView" class="auth-shell">
+  <div class="auth-orb orb-a"></div><div class="auth-orb orb-b"></div>
+  <div class="auth-card glass">
+    <div class="brand"><span class="brand-mark">TCM</span><span>TEZCODEMARS</span></div>
+    <div class="auth-copy"><div class="eyebrow">BARBER CRM</div><h1 id="authTitle">Welcome back, explorer</h1><p id="authSub">Run your day. Grow your business. Delight every client.</p></div>
+    <form id="authForm">
+      <label>Username<input id="authUsername" required autocomplete="username" placeholder="Admin / Botir / Akmal"></label>
+      <label>Email<input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com" class="register-only"></label>
+      <label>Password<input id="authPassword" type="password" required autocomplete="current-password" placeholder="••••••••"></label>
+      <label class="check"><input id="remember" type="checkbox"> <span data-i18n="remember">Remember me</span></label>
+      <button class="btn primary full" type="submit" id="authSubmit">SIGN IN</button>
+    </form>
+    <div class="auth-divider"><span>or continue with</span></div>
+    <div id="googleSignIn" class="google-signin"></div>
+    <div class="auth-switch"><span id="switchText">Don't have an account?</span> <button id="switchAuth" class="link">Create account</button></div>
+    <div class="demo-hints">Demo: <b>Admin</b> / Admin00000000 · <b>Botir</b> / Botir00000000 · <b>Akmal</b> / Client00000000</div>
+  </div>
+</div>
+
+<div id="appView" class="app-shell hidden">
+  <aside class="sidebar glass">
+    <div class="brand"><span class="brand-mark">TCM</span><span>TEZCODEMARS</span></div>
+    <div id="roleBadge" class="role-badge"></div>
+    <nav id="sideNav"></nav>
+    <div class="sidebar-bottom"><div class="status-dot"><i></i><span id="netText">Online</span></div><button class="icon-btn" id="logoutBtn" title="Logout">↪</button></div>
+  </aside>
+  <header class="topbar glass">
+    <button class="mobile-menu" id="menuBtn">☰</button>
+    <div><div class="eyebrow" id="sectionKicker">Workspace</div><h2 id="pageTitle">Dashboard</h2></div>
+    <div class="top-actions"><button class="icon-btn" id="themeBtn" title="Theme">◐</button><button class="avatar" id="avatarBtn">A</button></div>
+  </header>
+  <main id="mainContent"></main>
+  <nav id="mobileNav" class="mobile-nav glass"></nav>
+</div>
+
+<div id="modalHost"></div>
+<template id="spinner"><div class="spinner"></div></template>
+</body>
+</html>
